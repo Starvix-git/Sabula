@@ -7,54 +7,86 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body id="body">
-   
-    <section id="onkosa">
-           <h1 id="SABULA"></h1>
+    <main>
+        <section id="onkosa" aria-labelledby="SABULA">
+            <header class="profile-header">
+                <p class="eyebrow">Personal profile</p>
+                <h1 id="SABULA"></h1>
+            </header>
 
-           <!--first div-->
-        <div class="card">
-            <img src="sabula (1).jpg" alt="SABULA">
-             <h2> Professional & Personal Background.</h2>
-             <p><b>Profession</b><br>
-            Civil enginer working on infrastructure and road contraction Projectes.<br>
-        Currently working on a project in Nakawuka uganda.</p>
-        <p><b>Leadership & communication.</b><br>
-        A natural Leader and strong communicator, skilled at coordinating teams.<br>
-        Managing complex projects and keeping everyone aligned.</p>
-        <p><b>Family.</b>
-        One of six family beneficiares actively collaborating to establish and manage a family property trust</p>
-       </div>
+            <article class="card">
+                <div class="profile-image">
+                    <img src="sabula (1).jpg" alt="Sabula in a professional portrait">
+                </div>
+                <div class="card-content">
+                    <p class="section-label">About</p>
+                    <h2>Professional &amp; Personal Background</h2>
 
-       <!--second div-->
-       <div class="car">
-        <img src="sabula (2).jpg" alt="SABULA">
-        <h2>Interests & hobbies</h2>
-        <p><ol>
-            <li>
-                Football:<br>
-                Dedicated Manchester United fan and strategic Fantasy Premier League (FPL) manager.
-            </li>
-            <li>
-                Chess:<br>
-                Passionate about studying defensive tactics and mastering endgame checkmate patterns.
-            </li>
-            <li>
-                Cooking:<br>
-                Enjoy exploring regional recipes, Including traditional ways.
-            </li>
-            <li>
-                Home:<br>
-                Enjoying hands-on interior design and home improvement projects.
-            </li>
-        </ol></p>
+                    <div class="info-list">
+                        <section class="info-item">
+                            <h3>Profession</h3>
+                            <p>Civil engineer working on infrastructure and road construction projects. Currently working on a project in Nakawuka, Uganda.</p>
+                        </section>
+                        <section class="info-item">
+                            <h3>Leadership &amp; Communication</h3>
+                            <p>A natural leader and strong communicator, skilled at coordinating teams, managing complex projects, and keeping everyone aligned.</p>
+                        </section>
+                        <section class="info-item">
+                            <h3>Family</h3>
+                            <p>One of six family beneficiaries actively collaborating to establish and manage a family property trust.</p>
+                        </section>
+                        <section class="info-item">
+                            <h3>Contact</h3>
+                            <div class="contact-actions">
+                                <a class="contact-link phone-link" href="tel:+256750890213" aria-label="Call +256 750 890 213">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M6.62 10.79a15.9 15.9 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.24.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/>
+                                    </svg>
+                                    <span>Call</span>
+                                </a>
+                                <a class="contact-link whatsapp-link" href="https://wa.me/256750890213" target="_blank" rel="noopener noreferrer" aria-label="Chat with Sabula on WhatsApp">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12.04 2a9.88 9.88 0 00-8.4 15.1L2.35 22l5.02-1.32A9.94 9.94 0 1012.04 2zm0 17.95a8.05 8.05 0 01-4.1-1.12l-.29-.17-2.98.78.8-2.91-.19-.3A8.02 8.02 0 1112.04 19.95zm4.41-6.02c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2a7.25 7.25 0 01-1.34-1.67c-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.41-.54-.42h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.39 1.37.5.58.18 1.1.16 1.52.1.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/>
+                                    </svg>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </article>
 
-       </div>
-    </section>
-
-
+            <article class="car">
+                <div class="profile-image">
+                    <img src="sabula (2).jpg" alt="Sabula portrait">
+                </div>
+                <div class="card-content">
+                    <p class="section-label">Beyond work</p>
+                    <h2>Interests &amp; Hobbies</h2>
+                    <ol class="interests">
+                        <li>
+                            <h3>Football</h3>
+                            <p>Dedicated Manchester United fan and strategic Fantasy Premier League manager.</p>
+                        </li>
+                        <li>
+                            <h3>Chess</h3>
+                            <p>Passionate about studying defensive tactics and mastering endgame checkmate patterns.</p>
+                        </li>
+                        <li>
+                            <h3>Cooking</h3>
+                            <p>Enjoy exploring regional recipes and traditional cooking methods.</p>
+                        </li>
+                        <li>
+                            <h3>Home</h3>
+                            <p>Enjoy hands-on interior design and home improvement projects.</p>
+                        </li>
+                    </ol>
+                </div>
+            </article>
+        </section>
+    </main>
 
     <script src="inde.js"></script>
-</script>
 
     <footer id="site-footer">
         <div class="footer-inner">
